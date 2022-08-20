@@ -23,7 +23,6 @@ function MyComponent(props) {
 Now we can use this component in our application:
 
 ```jsx
-import React from 'react';
 import MyComponent from './MyComponent';
 
 function App() {
@@ -59,7 +58,7 @@ export default function CounterText({ count }) {
 }
 ```
 
-> Note: I can name arguments anything generally developers name as the prop `CounterText(prop)`. We can also do Object destructuring to get the props from props object. Like this: `CounterText({ count })`, and then we can use `count` in the component, like this: `<text>{count}</text>`. Instead of `<text>{props.count}</text>`. If you know Object destructuring, you can learn more about it [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment).
+> Note: I can name arguments anything generally developers name as the prop `CounterText(prop)`. We can also do Object destructuring to get the props from props object. Like this: `CounterText({ count })`, and then we can use `count` in the component, like this: `<text>{count}</text>`. Instead of `<text>{props.count}</text>`. If you don't know Object destructuring, you can learn more about it [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) or Google it.
 
 ## IncrementButton
 This component will increment the count.
@@ -104,7 +103,7 @@ import IncrementButton from "./components/incrementButton";
 import ChangesByAmount from "./components/changesByAmount";
 
 export default function App() {
-  // Declare a new state variable, which we'll call "count" and set it to 0. I will pass count to the CounterText component as a prop.
+  // Declare a new state variable. I will pass as prop to the CounterText.
   const [count, setCount] = React.useState(0);
 
   // I will pass this function to the `IncrementButton` component as a prop.
@@ -139,5 +138,7 @@ export default function App() {
     </div>
   );
 }
-
 ```
+
+# Code
+You can get the code for this tutorial [here](https://github.com/mrizwanashiq/learning-react-js/tree/example/function-component-and-prop)
